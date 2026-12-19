@@ -1,0 +1,4 @@
+-- Data stage: define prototypes (items, recipes, entities, technologies ...) here.
+-- Example:
+--   data:extend({ { type = "item", name = "my-item", ... } })
+-- Docs: https://lua-api.factorio.com/latest/prototypes.html

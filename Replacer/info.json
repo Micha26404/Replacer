@@ -1,0 +1,9 @@
+{
+  "name": "Replacer",
+  "version": "0.1.0",
+  "title": "Replacer",
+  "author": "Micha26404",
+  "description": "Replacer for deconstruction all matching entities and to replace them with another.",
+  "factorio_version": "2.1",
+  "dependencies": ["base >= 2.1.0"]
+}
