@@ -1,4 +1,4 @@
---https://github.com/Micha26404/Replacer
+--https://github.com/Micha26404/entity-replacer-cli
 --19.12.2026 version 1: keyboard only, no region selection and f4 extended tooltips prototype names.
 --19.12.2026 version 2: added C argument for limiting radius of entity A search
 --mark A for deconstruction then place ghost of B
